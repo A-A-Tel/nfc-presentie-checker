@@ -7,8 +7,8 @@
         Background="{StaticResource Background}"
         x:Class="Frontend.App.MainWindow.MainWindowView"
         x:DataType="mw:MainWindowViewModel"
-        Icon="/Assets/avalonia-logo.ico"
-        Title="productoverzicht">
+        Icon="avares://Frontend/Assets/roc-logo.ico"
+        Title="NFC-presentiechecker">
 
     <ScrollViewer>
         <ContentControl Content="{Binding CurrentPage}" />
