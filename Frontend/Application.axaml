@@ -26,5 +26,5 @@
         <SolidColorBrush x:Key="TextPrimary">#000000</SolidColorBrush>
         <SolidColorBrush x:Key="TextSecondary">#FFFFFF</SolidColorBrush>
     </Application.Resources>
-    
+
 </Application>
