@@ -5,25 +5,26 @@ using Frontend.App;
 
 namespace Frontend;
 
-/// <summary>
-///     Given a view model, returns the corresponding view if possible.
-/// </summary>
-[RequiresUnreferencedCode(
-    "Default implementation of ViewLocator involves reflection which may be trimmed away.",
-    Url = "https://docs.avaloniaui.net/docs/concepts/view-locator")]
 public class ViewLocator : IDataTemplate
 {
     public Control? Build(object? param)
     {
-        if (param is null)
+        if (param is not ViewModelBase viewModel)
             return null;
 
-        string name = param.GetType().FullName!.Replace("ViewModel", "View", StringComparison.Ordinal);
-        Type? type = Type.GetType(name);
+        Type viewModelType = viewModel.GetType();
+        string viewModelTypeName = viewModelType.FullName ?? throw new NullReferenceException(nameof(viewModelType.FullName));
+        
+        string viewName = viewModelTypeName.Replace("ViewModel", "View", StringComparison.Ordinal);
+        Type? viewType = Type.GetType(viewName);
 
-        if (type != null) return (Control)Activator.CreateInstance(type)!;
-
-        return new TextBlock { Text = "Not Found: " + name };
+        if (viewType is null) return new TextBlock { Text = "Not Found: " + viewName };
+        Control view = Activator.CreateInstance(viewType) as Control
+                       ?? throw new ReflectionTypeLoadException(
+                           [viewType],
+                           [new Exception("View class found, but could not be loaded")]
+                           );
+        return view;
     }
 
     public bool Match(object? data)

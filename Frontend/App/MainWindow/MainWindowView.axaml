@@ -4,7 +4,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:mw="clr-namespace:Frontend.App.MainWindow"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-        Background="#6250A3"
+        Background="{StaticResource Background}"
         x:Class="Frontend.App.MainWindow.MainWindowView"
         x:DataType="mw:MainWindowViewModel"
         Icon="/Assets/avalonia-logo.ico"
