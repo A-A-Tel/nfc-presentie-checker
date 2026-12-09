@@ -3,6 +3,9 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="Frontend/App/Dashboard/DashboardView.axaml" value="Frontend/Frontend.csproj" />
+        <entry key="Frontend/App/MainWindow/MainWindowView.axaml" value="Frontend/Frontend.csproj" />
+        <entry key="Frontend/Application.axaml" value="Frontend/Frontend.csproj" />
         <entry key="Frontend/Views/MainWindow.axaml" value="Frontend/Frontend.csproj" />
       </map>
     </option>
