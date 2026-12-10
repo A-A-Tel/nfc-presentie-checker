@@ -7,9 +7,9 @@ namespace Frontend.App.Pages.Dashboard;
 
 public class DashboardViewModel : PageViewModelBase
 {
-    public ICommand StudentListButton { get; }
-    public ICommand RecordAttendanceButton { get; }
-    public ICommand AttendanceListButton { get; }
+    public UiCommand StudentListButton { get; }
+    public UiCommand RecordAttendanceButton { get; }
+    public UiCommand AttendanceListButton { get; }
 
     private readonly INavigationService _navigation;
 
