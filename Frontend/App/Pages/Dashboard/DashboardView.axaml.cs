@@ -1,6 +1,6 @@
 using Avalonia.Controls;
 
-namespace Frontend.App.Dashboard;
+namespace Frontend.App.Pages.Dashboard;
 
 public partial class DashboardView : UserControl
 {

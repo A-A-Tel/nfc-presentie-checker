@@ -30,5 +30,10 @@
         <Using Include="System.Collections.Generic"/>
         <Using Include="System.Linq"/>
         <Using Include="System.Reflection"/>
+        <Using Include="System.Windows.Input"/>
+    </ItemGroup>
+
+    <ItemGroup>
+      <AdditionalFiles Include="App\Pages\Dashboard\DashboardView.axaml" />
     </ItemGroup>
 </Project>

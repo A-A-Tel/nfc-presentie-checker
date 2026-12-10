@@ -1,8 +1,8 @@
 using System.Runtime.InteropServices;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
-using Frontend.App.Dashboard;
 using Frontend.App.MainWindow;
+using Frontend.App.Pages.Dashboard;
 using Frontend.Extensions;
 using Frontend.Services;
 using Microsoft.Extensions.DependencyInjection;

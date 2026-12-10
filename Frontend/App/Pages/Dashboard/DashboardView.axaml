@@ -2,8 +2,10 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:dashboard="clr-namespace:Frontend.App.Pages.Dashboard"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="Frontend.App.Dashboard.DashboardView">
+             x:Class="Frontend.App.Pages.Dashboard.DashboardView"
+             x:DataType="dashboard:DashboardViewModel">
     <StackPanel Orientation="Vertical"
                 HorizontalAlignment="Center" 
                 VerticalAlignment="Center"
@@ -15,9 +17,18 @@
                     HorizontalAlignment="Center"
                     VerticalAlignment="Top"
                     Spacing="100">
-            <Button Classes="primary">Studentgegevens inzien</Button>
-            <Button Classes="primary">Presentie opnemen</Button>
-            <Button Classes="primary">Presentieopnames inzien</Button>
+            <Button Classes="primary" 
+                    Command="{Binding StudentListButton}">
+                Studentgegevens inzien
+            </Button>
+            <Button Classes="primary" 
+                    Command="{Binding RecordAttendanceButton}">
+                Presentie opnemen
+            </Button>
+            <Button Classes="primary" 
+                    Command="{Binding AttendanceListButton}">
+                Presentieopnames inzien
+            </Button>
         </StackPanel>
     </StackPanel>
 </UserControl>
