@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1045" height="765" viewBox="105 190 1045 765" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1045" height="765" viewBox="105 190 1045 765" role="img"
+     aria-labelledby="title desc">
     <title id="title">NFC-Presentiechecker</title>
     <desc id="desc">Logo met een presentiekaart, vinkje en NFC-signaal.</desc>
     <defs>
@@ -29,7 +30,8 @@
 
     <!-- Aanwezigheidsvinkje -->
     <circle cx="684" cy="625" r="110" fill="url(#magenta)"/>
-    <path d="M636 623l38 39 69-79" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M636 623l38 39 69-79" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"
+          stroke-linejoin="round"/>
 
     <!-- NFC-signaal: drie naar buiten lopende radiogolven -->
     <path d="M877 445c38 43 38 116 0 159" fill="none" stroke="url(#lilac)" stroke-width="53" stroke-linecap="round"/>
@@ -39,5 +41,6 @@
     <!-- Naam -->
     <text x="627" y="933" text-anchor="middle"
           font-family="DejaVu Sans, Arial, sans-serif" font-size="91"
-          font-weight="700" letter-spacing="-5" fill="#40234d">NFC-Presentiechecker</text>
+          font-weight="700" letter-spacing="-5" fill="#40234d">NFC-Presentiechecker
+    </text>
 </svg>

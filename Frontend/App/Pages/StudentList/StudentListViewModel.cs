@@ -4,7 +4,6 @@ public class StudentListViewModel : PageViewModelBase
 {
     public override Task LoadAsync()
     {
-
         return Task.CompletedTask;
     }
 }

@@ -11,9 +11,9 @@ namespace Frontend.Tests.Unit;
 
 public class DashboardViewModelTests
 {
+    private readonly CancellationToken _ct;
     private readonly Mock<INavigationService> _navMock;
     private readonly DashboardViewModel _sut;
-    private readonly CancellationToken _ct;
 
     public DashboardViewModelTests()
     {

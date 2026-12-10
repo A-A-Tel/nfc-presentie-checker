@@ -7,10 +7,6 @@ namespace Frontend.App.Pages.Dashboard;
 
 public class DashboardViewModel : PageViewModelBase
 {
-    public UiCommand StudentListButton { get; }
-    public UiCommand RecordAttendanceButton { get; }
-    public UiCommand AttendanceListButton { get; }
-
     private readonly INavigationService _navigation;
 
     public DashboardViewModel(INavigationService navigation)
@@ -21,11 +17,18 @@ public class DashboardViewModel : PageViewModelBase
         AttendanceListButton = GetAsCommand(_navigation.NavigateToAsync<AttendanceRecordingListViewModel>);
     }
 
+    public UiCommand StudentListButton { get; }
+    public UiCommand RecordAttendanceButton { get; }
+    public UiCommand AttendanceListButton { get; }
+
     private async Task StartNewRecording()
     {
         // TODO: Implement
         await _navigation.NavigateToAsync<AttendanceRecorderViewModel, AttendanceRecording>(new AttendanceRecording());
     }
 
-    public override Task LoadAsync() => Task.CompletedTask;
+    public override Task LoadAsync()
+    {
+        return Task.CompletedTask;
+    }
 }

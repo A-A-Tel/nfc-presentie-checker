@@ -1,6 +1,5 @@
 using ReactiveUI;
 using ReactiveUI.Primitives;
-using ReactiveUI.Primitives.Concurrency;
 
 namespace Frontend.App;
 

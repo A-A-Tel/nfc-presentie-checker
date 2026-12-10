@@ -31,10 +31,6 @@
         <Using Include="System.Linq"/>
         <Using Include="System.Reflection"/>
         <Using Include="System.Windows.Input"/>
-        <Using Include="ReactiveUI.ReactiveCommand&lt;ReactiveUI.Primitives.RxVoid, ReactiveUI.Primitives.RxVoid&gt;" Alias="UiCommand" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <AdditionalFiles Include="App\Pages\Dashboard\DashboardView.axaml" />
+        <Using Include="ReactiveUI.ReactiveCommand&lt;ReactiveUI.Primitives.RxVoid, ReactiveUI.Primitives.RxVoid&gt;" Alias="UiCommand"/>
     </ItemGroup>
 </Project>

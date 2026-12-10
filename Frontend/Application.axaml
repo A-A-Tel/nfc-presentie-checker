@@ -7,25 +7,25 @@
     <Application.DataTemplates>
         <local:ViewLocator />
     </Application.DataTemplates>
-    
+
     <Application.Resources>
-        <SolidColorBrush x:Key="Accent"         >#FCCA60</SolidColorBrush>
-        <SolidColorBrush x:Key="ActionBad"      >#BA0005</SolidColorBrush>
-        <SolidColorBrush x:Key="ActionGood"     >#11D611</SolidColorBrush>
-        <SolidColorBrush x:Key="ActionNeutral"  >#EBBE00</SolidColorBrush>
-        <SolidColorBrush x:Key="Background"     >#FFFFFF</SolidColorBrush>
-        <SolidColorBrush x:Key="Divider"        >#8A8787</SolidColorBrush>
-        <SolidColorBrush x:Key="Primary"        >#6E6EB4</SolidColorBrush>
-        <SolidColorBrush x:Key="PrimaryDark"    >#54275f</SolidColorBrush>
-        <SolidColorBrush x:Key="PrimaryLight"   >#7F89B4</SolidColorBrush>
-        <SolidColorBrush x:Key="Secondary"      >#104B99</SolidColorBrush>
-        <SolidColorBrush x:Key="TextPrimary"    >#000000</SolidColorBrush>
-        <SolidColorBrush x:Key="TextSecondary"  >#FFFFFF</SolidColorBrush>
+        <SolidColorBrush x:Key="Accent">#FCCA60</SolidColorBrush>
+        <SolidColorBrush x:Key="ActionBad">#BA0005</SolidColorBrush>
+        <SolidColorBrush x:Key="ActionGood">#11D611</SolidColorBrush>
+        <SolidColorBrush x:Key="ActionNeutral">#EBBE00</SolidColorBrush>
+        <SolidColorBrush x:Key="Background">#FFFFFF</SolidColorBrush>
+        <SolidColorBrush x:Key="Divider">#8A8787</SolidColorBrush>
+        <SolidColorBrush x:Key="Primary">#6E6EB4</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryDark">#54275f</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryLight">#7F89B4</SolidColorBrush>
+        <SolidColorBrush x:Key="Secondary">#104B99</SolidColorBrush>
+        <SolidColorBrush x:Key="TextPrimary">#000000</SolidColorBrush>
+        <SolidColorBrush x:Key="TextSecondary">#FFFFFF</SolidColorBrush>
     </Application.Resources>
 
     <Application.Styles>
         <Fluent2Theme />
-        
+
         <Style Selector="Button.primary">
             <Setter Property="Background" Value="{StaticResource Primary}" />
             <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
@@ -35,7 +35,7 @@
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="FontSize" Value="20" />
         </Style>
-        
+
         <Style Selector="Button.primary">
             <Setter Property="Background" Value="{StaticResource Primary}" />
             <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
@@ -45,7 +45,7 @@
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="FontSize" Value="20" />
         </Style>
-        
+
         <Style Selector="Button.primary:po">
             <Setter Property="Background" Value="{StaticResource Primary}" />
             <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
@@ -55,13 +55,13 @@
             <Setter Property="Cursor" Value="Hand" />
             <Setter Property="FontSize" Value="20" />
         </Style>
-        
+
         <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
             <Setter Property="Background" Value="{StaticResource Primary}" />
             <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
             <Setter Property="Opacity" Value="0.88" />
         </Style>
-        
+
         <Style Selector="Button.primary:pressed /template/ ContentPresenter">
             <Setter Property="Background" Value="{StaticResource Primary}" />
             <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
