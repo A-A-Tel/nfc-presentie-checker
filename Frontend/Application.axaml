@@ -20,7 +20,7 @@
         <SolidColorBrush x:Key="Background">#FFFFFF</SolidColorBrush>
         <SolidColorBrush x:Key="Divider">#8A8787</SolidColorBrush>
         <SolidColorBrush x:Key="Primary">#6E6EB4</SolidColorBrush>
-        <SolidColorBrush x:Key="PrimaryDark">#5858B4</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryDark">#756DB4</SolidColorBrush>
         <SolidColorBrush x:Key="PrimaryLight">#7F89B4</SolidColorBrush>
         <SolidColorBrush x:Key="Secondary">#104B99</SolidColorBrush>
         <SolidColorBrush x:Key="TextPrimary">#000000</SolidColorBrush>
