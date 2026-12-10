@@ -12,17 +12,18 @@ public class ViewLocator : IDataTemplate
             return null;
 
         Type viewModelType = viewModel.GetType();
-        string viewModelTypeName =
-            viewModelType.FullName ?? throw new NullReferenceException(nameof(viewModelType.FullName));
+        string viewModelTypeName = viewModelType.FullName
+                                   ?? throw new InvalidOperationException(
+                                       "ViewModel has no fully qualified type name."
+                                   );
 
         string viewName = viewModelTypeName.Replace("ViewModel", "View", StringComparison.Ordinal);
         Type? viewType = Type.GetType(viewName);
 
         if (viewType is null) return new TextBlock { Text = "Not Found: " + viewName };
         Control view = Activator.CreateInstance(viewType) as Control
-                       ?? throw new ReflectionTypeLoadException(
-                           [viewType],
-                           [new Exception("View class found, but could not be loaded")]
+                       ?? throw new InvalidOperationException(
+                           $"View '{viewName}' could not be instantiated as a Control."
                        );
         return view;
     }
