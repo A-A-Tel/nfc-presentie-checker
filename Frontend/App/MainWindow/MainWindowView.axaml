@@ -7,7 +7,7 @@
         Background="{StaticResource Background}"
         x:Class="Frontend.App.MainWindow.MainWindowView"
         x:DataType="mw:MainWindowViewModel"
-        Icon="avares://Frontend/Assets/roc-logo.ico"
+        Icon="avares://Frontend/Assets/icon.ico"
         Title="NFC-presentiechecker">
 
     <ScrollViewer>

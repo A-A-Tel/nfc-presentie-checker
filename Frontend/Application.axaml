@@ -2,29 +2,76 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="Frontend.Application"
              xmlns:local="using:Frontend"
-             RequestedThemeVariant="Default">
+             RequestedThemeVariant="Light">
 
     <Application.DataTemplates>
         <local:ViewLocator />
     </Application.DataTemplates>
 
-    <Application.Styles>
-        <Fluent2Theme />
-    </Application.Styles>
-
     <Application.Resources>
         <SolidColorBrush x:Key="Accent">#FCCA60</SolidColorBrush>
         <SolidColorBrush x:Key="ActionBad">#BA0005</SolidColorBrush>
         <SolidColorBrush x:Key="ActionGood">#11D611</SolidColorBrush>
-        <SolidColorBrush x:Key="ActionNeutral">#EB8100</SolidColorBrush>
-        <SolidColorBrush x:Key="Background">#6250A3</SolidColorBrush>
+        <SolidColorBrush x:Key="ActionNeutral">#EBBE00</SolidColorBrush>
+        <SolidColorBrush x:Key="Background">#FFFFFF</SolidColorBrush>
         <SolidColorBrush x:Key="Divider">#8A8787</SolidColorBrush>
-        <SolidColorBrush x:Key="Primary">#6E6EB5</SolidColorBrush>
-        <SolidColorBrush x:Key="PrimaryDark">#2B2B5C</SolidColorBrush>
-        <SolidColorBrush x:Key="PrimaryLight">#C8C8FA</SolidColorBrush>
-        <SolidColorBrush x:Key="Secondary">#FFFFFF</SolidColorBrush>
+        <SolidColorBrush x:Key="Primary">#6E6EB4</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryDark">#54275f</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryLight">#7F89B4</SolidColorBrush>
+        <SolidColorBrush x:Key="Secondary">#104B99</SolidColorBrush>
         <SolidColorBrush x:Key="TextPrimary">#000000</SolidColorBrush>
         <SolidColorBrush x:Key="TextSecondary">#FFFFFF</SolidColorBrush>
     </Application.Resources>
+
+    <Application.Styles>
+        <Fluent2Theme />
+
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="{StaticResource Primary}" />
+            <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FontSize" Value="20" />
+        </Style>
+
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="{StaticResource Primary}" />
+            <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FontSize" Value="20" />
+        </Style>
+
+        <Style Selector="Button.primary:po">
+            <Setter Property="Background" Value="{StaticResource Primary}" />
+            <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FontSize" Value="20" />
+        </Style>
+
+        <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource Primary}" />
+            <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
+            <Setter Property="Opacity" Value="0.88" />
+        </Style>
+
+        <Style Selector="Button.primary:pressed /template/ ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource Primary}" />
+            <Setter Property="Foreground" Value="{StaticResource TextSecondary}" />
+            <Setter Property="Opacity" Value="0.75" />
+        </Style>
+
+        <Style Selector="Button.primary:disabled /template/ ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource PrimaryLight}" />
+            <Setter Property="Foreground" Value="#F3F4F6" />
+        </Style>
+    </Application.Styles>
 
 </Application>
