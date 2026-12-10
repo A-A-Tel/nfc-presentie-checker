@@ -7,15 +7,17 @@
     <StackPanel Orientation="Vertical"
                 HorizontalAlignment="Center" 
                 VerticalAlignment="Center"
-                Spacing="50">
+                Spacing="300">
         <Svg
             Path="avares://Frontend/Assets/logo.svg"
-            Width="400"/>
+            Width="370"/>
         <StackPanel Orientation="Horizontal"
                     HorizontalAlignment="Center"
-                    VerticalAlignment="Bottom"
-                    Spacing="50">
-            
+                    VerticalAlignment="Top"
+                    Spacing="100">
+            <Button Classes="primary">Studentgegevens inzien</Button>
+            <Button Classes="primary">Presentie opnemen</Button>
+            <Button Classes="primary">Presentieopnames inzien</Button>
         </StackPanel>
     </StackPanel>
 </UserControl>
